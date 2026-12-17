@@ -4,7 +4,10 @@
 
 ## Збірка і запуск
 bison -d -v parser.y
+
 flex lexer.l
+
 gcc parser.tab.c lex.yy.c -o calc
+
 ./calc
 
